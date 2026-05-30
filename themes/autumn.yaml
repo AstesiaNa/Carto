@@ -1,0 +1,22 @@
+id: autumn
+name: Autumn
+description: 深棕底配金色/橙红色道路，秋日暖意正浓
+preview_colors:
+  - '#2D1B00'
+  - '#D2691E'
+  - '#FF8C00'
+  - '#FFD700'
+render_colors:
+  bg: '#2D1B00'
+  text: '#FFE4B5'
+  gradient_color: '#2D1B00'
+  water: '#1A1510'
+  parks: '#2A2010'
+  road_motorway: '#FFD700'
+  road_primary: '#FF8C00'
+  road_secondary: '#D2691E'
+  road_tertiary: '#A0522D'
+  road_residential: '#5A3520'
+  road_service: '#4D2E1C'
+  road_track: '#462B1A'
+  road_default: '#402818'

@@ -1,0 +1,22 @@
+id: vintage
+name: Vintage
+description: 羊皮纸底配古金色道路，古典优雅老地图风
+preview_colors:
+  - '#F4E4C1'
+  - '#6A5540'
+  - '#4A3520'
+  - '#A06828'
+render_colors:
+  bg: '#F4E4C1'
+  text: '#3C2A1A'
+  gradient_color: '#F4E4C1'
+  water: '#D0CAA8'
+  parks: '#D4D0A0'
+  road_motorway: '#A06828'
+  road_primary: '#4A3520'
+  road_secondary: '#5A4530'
+  road_tertiary: '#6A5540'
+  road_residential: '#8A7A6A'
+  road_service: '#9A8A7A'
+  road_track: '#A49484'
+  road_default: '#AA9A8A'

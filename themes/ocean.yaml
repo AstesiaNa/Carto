@@ -1,0 +1,22 @@
+id: ocean
+name: Ocean
+description: 深海蓝底配青绿色道路，宛如海底世界
+preview_colors:
+  - '#001429'
+  - '#006060'
+  - '#3DAAA0'
+  - '#7ECFC8'
+render_colors:
+  bg: '#001429'
+  text: '#B8DCE0'
+  gradient_color: '#001429'
+  water: '#001020'
+  parks: '#002828'
+  road_motorway: '#7ECFC8'
+  road_primary: '#3DAAA0'
+  road_secondary: '#008078'
+  road_tertiary: '#006060'
+  road_residential: '#004548'
+  road_service: '#003A3D'
+  road_track: '#003338'
+  road_default: '#002D32'

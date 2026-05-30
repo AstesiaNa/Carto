@@ -1,0 +1,22 @@
+id: blueprint
+name: Blueprint
+description: 深蓝底配白色/浅蓝道路，工程蓝图风格
+preview_colors:
+  - '#003082'
+  - '#7EB0E0'
+  - '#D0E4F8'
+  - '#FFFFFF'
+render_colors:
+  bg: '#003082'
+  text: '#FFFFFF'
+  gradient_color: '#003082'
+  water: '#002868'
+  parks: '#003870'
+  road_motorway: '#FFFFFF'
+  road_primary: '#D0E4F8'
+  road_secondary: '#A0C8F0'
+  road_tertiary: '#7EB0E0'
+  road_residential: '#5090D0'
+  road_service: '#4080C0'
+  road_track: '#3878B8'
+  road_default: '#3070B0'

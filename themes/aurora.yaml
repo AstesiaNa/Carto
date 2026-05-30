@@ -1,0 +1,22 @@
+id: aurora
+name: Aurora
+description: 暗夜底配青绿荧光道路，极光主题绮丽梦幻
+preview_colors:
+  - '#0A0E27'
+  - '#009980'
+  - '#00D4A0'
+  - '#00FFC8'
+render_colors:
+  bg: '#0A0E27'
+  text: '#D0F0E0'
+  gradient_color: '#0A0E27'
+  water: '#0A1020'
+  parks: '#0E1A12'
+  road_motorway: '#00FFC8'
+  road_primary: '#00D4A0'
+  road_secondary: '#009980'
+  road_tertiary: '#006650'
+  road_residential: '#003A30'
+  road_service: '#002D25'
+  road_track: '#00261F'
+  road_default: '#00201A'

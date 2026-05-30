@@ -1,0 +1,22 @@
+id: forest
+name: Forest
+description: 墨绿底配浅翠绿道路，如从林冠俯瞰森林
+preview_colors:
+  - '#1A1C16'
+  - '#3D7A3D'
+  - '#5E9A5E'
+  - '#8FC88F'
+render_colors:
+  bg: '#1A1C16'
+  text: '#C5D5B5'
+  gradient_color: '#1A1C16'
+  water: '#1A2530'
+  parks: '#1F2A18'
+  road_motorway: '#8FC88F'
+  road_primary: '#5E9A5E'
+  road_secondary: '#3D7A3D'
+  road_tertiary: '#2D5A2D'
+  road_residential: '#1F3A1F'
+  road_service: '#1A321A'
+  road_track: '#182E18'
+  road_default: '#162A16'

@@ -1,0 +1,29 @@
+# Carto 全局配置文件
+# 优先级: CLI 参数 > 当前目录 config.yaml > ~/.carto/config.yaml > 内置默认
+
+# 默认主题（midnight / ocean / neon / cyberpunk 等 18 种）
+theme: midnight
+
+# 布局模板: pure（纯路网无文字）| minimal（无文字有渐层）| bottom-title | top-title
+template: pure
+
+# 地图半径（米），建议 1000~10000
+distance: 3000
+
+# 输出格式: png / svg / pdf
+format: png
+
+# 输出分辨率（每英寸点数）
+dpi: 200
+
+# 画布尺寸（英寸），[宽, 高]
+figsize: [12, 12]
+
+# 是否渲染水体
+show_water: true
+
+# 是否渲染公园/绿地
+show_parks: true
+
+# OSM 数据缓存目录
+cache_dir: ~/.carto/cache

@@ -1,0 +1,22 @@
+id: sunset
+name: Sunset
+description: 深紫夜空底配金黄/橙红色道路，日落余晖
+preview_colors:
+  - '#1A0A2E'
+  - '#E8751A'
+  - '#FFB02E'
+  - '#FCE762'
+render_colors:
+  bg: '#1A0A2E'
+  text: '#FFE0B2'
+  gradient_color: '#1A0A2E'
+  water: '#150830'
+  parks: '#2A1530'
+  road_motorway: '#FCE762'
+  road_primary: '#FFB02E'
+  road_secondary: '#E8751A'
+  road_tertiary: '#B84A1E'
+  road_residential: '#6A2820'
+  road_service: '#50201A'
+  road_track: '#431C18'
+  road_default: '#391814'

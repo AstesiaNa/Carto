@@ -1,0 +1,22 @@
+id: desert
+name: Desert
+description: 沙色底配陶土/赭石色道路，热情沙漠风情
+preview_colors:
+  - '#F5DEB3'
+  - '#A07040'
+  - '#C55A1A'
+  - '#C8D8B8'
+render_colors:
+  bg: '#F5DEB3'
+  text: '#3C2415'
+  gradient_color: '#F5DEB3'
+  water: '#C8D8B8'
+  parks: '#D8D0A0'
+  road_motorway: '#C55A1A'
+  road_primary: '#A07040'
+  road_secondary: '#B89868'
+  road_tertiary: '#C8AE80'
+  road_residential: '#D0BE90'
+  road_service: '#D5C498'
+  road_track: '#D8C89E'
+  road_default: '#DACAA0'

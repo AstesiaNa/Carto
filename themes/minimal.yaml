@@ -1,0 +1,22 @@
+id: minimal
+name: Minimal
+description: 浅灰底配深灰道路层次，极致简约北欧风
+preview_colors:
+  - '#FAFAFA'
+  - '#9E9E9E'
+  - '#616161'
+  - '#424242'
+render_colors:
+  bg: '#FAFAFA'
+  text: '#424242'
+  gradient_color: '#FAFAFA'
+  water: '#ECEFF1'
+  parks: '#F0F0F0'
+  road_motorway: '#424242'
+  road_primary: '#616161'
+  road_secondary: '#808080'
+  road_tertiary: '#9E9E9E'
+  road_residential: '#BCBCBC'
+  road_service: '#CECECE'
+  road_track: '#D6D6D6'
+  road_default: '#DCDCDC'

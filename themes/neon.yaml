@@ -1,0 +1,22 @@
+id: neon
+name: Neon
+description: 纯黑底配粉红/青色霓虹道路，赛博城夜景
+preview_colors:
+  - '#0A0A0A'
+  - '#00E5FF'
+  - '#39FF14'
+  - '#FF1493'
+render_colors:
+  bg: '#0A0A0A'
+  text: '#EAEAEA'
+  gradient_color: '#0A0A0A'
+  water: '#001212'
+  parks: '#0A120A'
+  road_motorway: '#FF1493'
+  road_primary: '#00E5FF'
+  road_secondary: '#39FF14'
+  road_tertiary: '#FFD700'
+  road_residential: '#2A1540'
+  road_service: '#201035'
+  road_track: '#1C0E30'
+  road_default: '#180C2C'

@@ -1,0 +1,22 @@
+id: arctic
+name: Arctic
+description: 冰蓝底配钢蓝色系道路，清冷通透的极地风格
+preview_colors:
+  - '#F0F8FF'
+  - '#8FC0E0'
+  - '#4682B4'
+  - '#2C5F8A'
+render_colors:
+  bg: '#F0F8FF'
+  text: '#2C3E50'
+  gradient_color: '#F0F8FF'
+  water: '#D0E8F8'
+  parks: '#D8EAE0'
+  road_motorway: '#2C5F8A'
+  road_primary: '#4682B4'
+  road_secondary: '#6BA3D6'
+  road_tertiary: '#8FC0E0'
+  road_residential: '#B0D4F0'
+  road_service: '#C0DDF2'
+  road_track: '#C5E0F4'
+  road_default: '#CAE3F5'

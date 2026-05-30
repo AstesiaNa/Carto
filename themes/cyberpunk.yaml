@@ -1,0 +1,22 @@
+id: cyberpunk
+name: Cyberpunk
+description: 深紫底配粉红/青色霓虹道路，赛博朋克风格
+preview_colors:
+  - '#0D0221'
+  - '#B829DD'
+  - '#05D9E8'
+  - '#FF2A6D'
+render_colors:
+  bg: '#0D0221'
+  text: '#D1F7FF'
+  gradient_color: '#0D0221'
+  water: '#08061A'
+  parks: '#100830'
+  road_motorway: '#FF2A6D'
+  road_primary: '#05D9E8'
+  road_secondary: '#B829DD'
+  road_tertiary: '#7B2D8E'
+  road_residential: '#2A1648'
+  road_service: '#22123E'
+  road_track: '#1E1039'
+  road_default: '#1A0E35'

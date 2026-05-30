@@ -1,0 +1,22 @@
+id: classic
+name: Classic
+description: 暖米色底配深棕高速公路，大地色系道路层次分明
+preview_colors:
+  - '#F5F0E8'
+  - '#8C7868'
+  - '#4C3828'
+  - '#3C2818'
+render_colors:
+  bg: '#F5F0E8'
+  text: '#2F2F2F'
+  gradient_color: '#F5F0E8'
+  water: '#C4D6C8'
+  parks: '#D4C8A0'
+  road_motorway: '#3C2818'
+  road_primary: '#4C3828'
+  road_secondary: '#6C5848'
+  road_tertiary: '#8C7868'
+  road_residential: '#B0A598'
+  road_service: '#C0B8A8'
+  road_track: '#C8C0B2'
+  road_default: '#CDC6BA'

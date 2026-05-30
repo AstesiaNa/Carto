@@ -1,0 +1,14 @@
+# Carto .gitignore
+__pycache__/
+*.pyc
+.venv/
+.venv_win/
+dist/
+*.egg-info/
+*.carto_cache
+cache/
+output/
+.carto_cache
+.env
+generate_themes.py
+_generate_themes.py

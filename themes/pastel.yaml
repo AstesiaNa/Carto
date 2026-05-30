@@ -1,0 +1,22 @@
+id: pastel
+name: Pastel
+description: 柔粉底配玫瑰粉/淡紫色道路，温柔甜美
+preview_colors:
+  - '#FFF5F7'
+  - '#C0B0C0'
+  - '#C8A0C8'
+  - '#D48A9A'
+render_colors:
+  bg: '#FFF5F7'
+  text: '#6B4C5A'
+  gradient_color: '#FFF5F7'
+  water: '#D8ECF5'
+  parks: '#D8F0D8'
+  road_motorway: '#D48A9A'
+  road_primary: '#C8A0C8'
+  road_secondary: '#C0B0C0'
+  road_tertiary: '#C0B8C0'
+  road_residential: '#C8C0C8'
+  road_service: '#D0C8D0'
+  road_track: '#D5D0D5'
+  road_default: '#D8D4D8'

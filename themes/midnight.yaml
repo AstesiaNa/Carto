@@ -1,0 +1,22 @@
+id: midnight
+name: Midnight
+description: 深蓝色夜空底，电光蓝高速公路如星河璀璨
+preview_colors:
+  - '#0D1117'
+  - '#26589E'
+  - '#3A7BC8'
+  - '#5BA3E6'
+render_colors:
+  bg: '#0D1117'
+  text: '#C8D6E5'
+  gradient_color: '#0D1117'
+  water: '#0C1A30'
+  parks: '#0F1E18'
+  road_motorway: '#5BA3E6'
+  road_primary: '#3A7BC8'
+  road_secondary: '#26589E'
+  road_tertiary: '#1A4078'
+  road_residential: '#152C55'
+  road_service: '#122645'
+  road_track: '#10223E'
+  road_default: '#0F1F38'

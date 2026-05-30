@@ -1,0 +1,22 @@
+id: monochrome
+name: Monochrome
+description: 黑白灰经典配色，极简纯粹的黑白城市地图
+preview_colors:
+  - '#FFFFFF'
+  - '#888888'
+  - '#444444'
+  - '#222222'
+render_colors:
+  bg: '#FFFFFF'
+  text: '#111111'
+  gradient_color: '#FFFFFF'
+  water: '#E8E8E8'
+  parks: '#EEEEEE'
+  road_motorway: '#222222'
+  road_primary: '#444444'
+  road_secondary: '#666666'
+  road_tertiary: '#888888'
+  road_residential: '#A0A0A0'
+  road_service: '#B0B0B0'
+  road_track: '#B8B8B8'
+  road_default: '#C0C0C0'

@@ -1,0 +1,22 @@
+id: default
+name: Default
+description: 清洁现代风格，白色底配暗红高速公路高亮
+preview_colors:
+  - '#FFFFFF'
+  - '#707070'
+  - '#303030'
+  - '#5E1A1A'
+render_colors:
+  bg: '#FFFFFF'
+  text: '#222222'
+  gradient_color: '#FFFFFF'
+  water: '#D6EAF8'
+  parks: '#D5F5E3'
+  road_motorway: '#5E1A1A'
+  road_primary: '#303030'
+  road_secondary: '#505050'
+  road_tertiary: '#707070'
+  road_residential: '#909090'
+  road_service: '#A0A0A0'
+  road_track: '#B0B0B0'
+  road_default: '#B8B8B8'

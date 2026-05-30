@@ -1,0 +1,22 @@
+id: watercolor
+name: Watercolor
+description: 亚麻底配灰蓝绿色道路，清透水彩画风格
+preview_colors:
+  - '#FAF0E6'
+  - '#88A8A5'
+  - '#6B8E8E'
+  - '#4A7A7A'
+render_colors:
+  bg: '#FAF0E6'
+  text: '#3A4A4A'
+  gradient_color: '#FAF0E6'
+  water: '#C8D8D8'
+  parks: '#D0E0D0'
+  road_motorway: '#4A7A7A'
+  road_primary: '#6B8E8E'
+  road_secondary: '#88A8A5'
+  road_tertiary: '#A0BBB8'
+  road_residential: '#B8CCC8'
+  road_service: '#C4D4D0'
+  road_track: '#CAD8D4'
+  road_default: '#CDDBD6'
